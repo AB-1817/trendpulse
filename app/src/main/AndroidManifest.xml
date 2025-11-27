@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Internet permission (required for API calls & Google Sign-In) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="TrendPulse - AI Stock Recommender"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TrendPulse">
+
+        <!-- Login Screen: FIRST screen of the app -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+
+            <!-- Launcher Activity -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- Main Home Screen (AI Stock Recommender) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- (Optional) If you added Google Sign-In SHA keys -->
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+
+    </application>
+
+</manifest>
